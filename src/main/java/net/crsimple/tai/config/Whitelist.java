@@ -11,6 +11,8 @@ import java.util.List;
 @Configuration
 @PropertySource("classpath:whitelist.properties")
 public class Whitelist {
+    @Value("${enabled}")
+    private boolean enabled;
     @Value("#{'${whitelist}'.split(',')}")
     private List<String> whitelist;
 }

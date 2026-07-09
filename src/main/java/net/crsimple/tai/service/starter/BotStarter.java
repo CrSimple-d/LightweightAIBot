@@ -1,4 +1,4 @@
-package net.crsimple.tai.service;
+package net.crsimple.tai.service.starter;
 
 import net.crsimple.tai.TelegramBotInstance;
 import org.springframework.beans.factory.annotation.Autowired;

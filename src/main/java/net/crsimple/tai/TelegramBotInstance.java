@@ -4,6 +4,7 @@ import net.crsimple.tai.config.BotConfig;
 import net.crsimple.tai.service.CommandHandler;
 import net.crsimple.tai.service.MessageHandler;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
 import org.telegram.telegrambots.meta.api.objects.Update;
 

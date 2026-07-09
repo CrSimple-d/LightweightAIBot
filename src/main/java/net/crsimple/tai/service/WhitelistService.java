@@ -15,9 +15,14 @@ public class WhitelistService {
     }
 
     public boolean isAtWhitelist(User user) {
-        return whitelist.getWhitelist().contains(user.getUserName());
+        if (!isEnabled()) return true;
+        return isAtWhitelist(user.getUserName());
     }
     public boolean isAtWhitelist(String username) {
+        if (!isEnabled()) return true;
         return whitelist.getWhitelist().contains(username);
+    }
+    public boolean isEnabled() {
+        return whitelist.isEnabled();
     }
 }

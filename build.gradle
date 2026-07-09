@@ -5,12 +5,12 @@ plugins {
 }
 
 group = 'net.crsimple'
-version = '0.0.3-SNAPSHOT'
+version = '0.3-2'
 description = 'TelegramAIDemoBot'
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(17)
+        languageVersion = JavaLanguageVersion.of(21)
     }
 }
 
